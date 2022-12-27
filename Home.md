@@ -1,3 +1,4 @@
+
 Welcome to the oduwacoin wiki!
 
 
@@ -81,5 +82,8 @@ We are leveraging cryptocurrency to unlock economic power for the people and mak
 
 ## Demographics
 **Official user(s)**:	Pan-African
+
+## Explorer
+see explorer [Block Explorer](https://oduwaexplorer.com) for live transactions. The block explorer provides an API allowing users and/or applications to retrieve information from the network without the need for a local wallet.
 
 
