@@ -9,7 +9,7 @@ Unlike centralized fiat money, Oduwacoin is a decentralized open-source blockcha
 **Do not liquidate your entire portfolio*
 **Buying more Oduwa increases the value of the next OWC.* 
 **There are only 21 Million ODUWACOINS worldwide; scarcity creates demand.*
-**Use Oduwacoin wisely, and for legal activities*
+**Use Oduwacoin wisely and for legal activities*
 **Early believers benefit the most*
 **No transaction fee to receive and send Oduwacoin.*
 **User security is our #1. priority, offenders will be banned without warning.*
@@ -19,9 +19,9 @@ Unlike centralized fiat money, Oduwacoin is a decentralized open-source blockcha
 ## CHOOSE A WALLET
 To use Oduwacoin, the first thing you will need is a wallet.
 
-Visit our [Downloads page ](https://www.oduwacoin.io/live-products)and get the right wallet for you. The Oduwacoin wallets are applications built on the Oduwacore chain, are available on multiple platforms, and contain everything you need to use Oduwacoin( OWC).
+Visit our [Downloads page ](https://www.oduwacoin.io/live-products)and get the right wallet. The Oduwacoin wallets are applications built on the Oduwacore chain, are available on multiple platforms, and contain everything you need to use Oduwacoin( OWC).
 
-The community flagship mobile wallet is Oduwapay
+The community's flagship mobile wallet is Oduwapay.
 
 Available on [Appstore ](https://apps.apple.com/us/app/oduwapay-oduwa-coin-wallet/id1465449059)and [Playstore](https://play.google.com/store/apps/details?id=com.oduwa)
 
@@ -38,7 +38,7 @@ Buy with your bank card anywhere in the World. [Buy with your bankcard](https://
 
 
 ## IT'S A CURRENCY: USE IT!
-Oduwacoin is a currency and can be exchanged for goods, services and conventional with other local currencies, privately send and recieve Oduwacoin with very no fees. Check list of stores accepting Oduwacooin here [Oduwacoin Stores ](https://oduwacoinstores.com/)
+Oduwacoin is a currency that can be exchanged for goods, services, and conventional with other local currencies; privately send and receive Oduwacoin with no fees. Checklist of stores accepting Oduwacooin here [Oduwacoin Stores ](https://oduwacoinstores.com/)
 
 
 
@@ -47,5 +47,39 @@ Cryptocurrency For the Unbanked and Underserved
 
 ## OUR MISSION:
 We are leveraging cryptocurrency to unlock economic power for the people and make money easier
+
+## Denominations  
+**Plural**: Oduwacoins  
+**Code**: OWC  
+**Precision**:	10-8
+
+## Subunits	
+1⁄1000	Oduwacoins mOWC  
+1⁄1000000	Oduwacoins µOWC  
+1⁄100000000	Oduwashi- Oduwacoins  
+
+## Development
+**Original author(s)**:	Bright Enabulele  
+**White paper**:	https://indd.adobe.com/view/450c91d0-93ce-4e67-8883-78fc61ae290e  
+**Initial release**:	January 4, 2018  
+**Latest release**:	v2.0.0.1-IVIE / JUNE 1, 2021  
+**Code repository**:	https://github.com/ODUWAX/oduwacoin  
+**Development status**:	Active  
+**Source model**:	open-source software  
+**License**:	MIT License  
+
+## Ledger
+**Timestamping scheme**: Proof-of-stake
+**Hash function**: Scrypt
+**Block reward**:	20
+**Block time**:	120 seconds
+**Circulating supply**:	OWC 15.17 million
+**Supply limit**:	21 million
+
+## Valuation
+**Exchange rate**:	Floating
+
+## Demographics
+**Official user(s)**:	Pan-African
 
 
